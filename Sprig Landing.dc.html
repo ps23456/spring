@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; background: #FAF6EF; }
+  body { font-family: 'Instrument Sans', sans-serif; color: #1E1A16; }
+  a { color: #1E1A16; text-decoration: none; }
+  a:hover { color: #E8542F; }
+  ::selection { background: #FFD9CC; }
+  @keyframes floatCard { 0%,100% { transform: rotate(-4deg) translateY(0); } 50% { transform: rotate(-4deg) translateY(-12px); } }
+  @keyframes floatCard2 { 0%,100% { transform: rotate(5deg) translateY(0); } 50% { transform: rotate(5deg) translateY(-8px); } }
+  @keyframes riseIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+</helmet>
+
+<div style="min-height: 100vh; background: #FAF6EF;">
+
+  <!-- Nav -->
+  <nav style="display: flex; align-items: center; justify-content: space-between; padding: 22px 48px; max-width: 1280px; margin: 0 auto; box-sizing: border-box;">
+    <div style="display: flex; align-items: baseline; gap: 6px;">
+      <span style="font-family: 'Young Serif', serif; font-size: 26px; letter-spacing: -0.5px;">sprig</span>
+      <span style="width: 8px; height: 8px; border-radius: 50%; background: {{ accent }}; display: inline-block;"></span>
+    </div>
+    <div style="display: flex; gap: 32px; font-size: 15px; font-weight: 500; align-items: center;">
+      <a href="#catalog">What to gift</a>
+      <a href="#how">How it works</a>
+      <a href="#teams">For organizations</a>
+      <a href="#redeem">Redeem a gift</a>
+    </div>
+    <a href="#catalog" style="background: #1E1A16; color: #FAF6EF; padding: 11px 22px; border-radius: 999px; font-size: 15px; font-weight: 600;" style-hover="background: {{ accent }}; color: #FFFFFF;">Send a gift</a>
+  </nav>
+
+  <!-- Hero -->
+  <header style="max-width: 1280px; margin: 0 auto; padding: 64px 48px 96px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; box-sizing: border-box;">
+    <div style="animation: riseIn 0.7s ease both;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #E4DCCC; border-radius: 999px; padding: 7px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #6B5F4E; margin-bottom: 28px;">
+        <span style="width: 6px; height: 6px; border-radius: 50%; background: #3F6B4F;"></span>
+        The gift that compounds
+      </div>
+      <h1 style="font-family: 'Young Serif', serif; font-size: 68px; line-height: 1.04; margin: 0 0 24px; letter-spacing: -1.5px; text-wrap: pretty;">Gift someone the tools to <span style="color: {{ accent }};">grow</span>.</h1>
+      <p style="font-size: 19px; line-height: 1.6; color: #4C4336; margin: 0 0 36px; max-width: 480px; text-wrap: pretty;">AI credits, subscriptions, courses, and tools — sent as easily as a gift card. Because the best gift isn't a thing. It's a head start.</p>
+      <div style="display: flex; gap: 14px; align-items: center;">
+        <a href="#catalog" style="background: {{ accent }}; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-size: 17px; font-weight: 600; box-shadow: 0 8px 24px rgba(232,84,47,0.28);" style-hover="background: #1E1A16; color: #FAF6EF;">Send a gift →</a>
+        <a href="#how" style="padding: 16px 26px; border-radius: 999px; font-size: 17px; font-weight: 600; border: 1.5px solid #D9CFBC;" style-hover="border-color: #1E1A16;">See how it works</a>
+      </div>
+      <p style="margin: 28px 0 0; font-size: 14px; color: #8A7D68;">Delivered by email or link · No account needed to redeem</p>
+    </div>
+
+    <!-- Gift card stack -->
+    <div style="position: relative; height: 420px;">
+      <div style="position: absolute; top: 40px; right: 20px; width: 340px; background: #3F6B4F; color: #F4EFE3; border-radius: 20px; padding: 26px; box-sizing: border-box; box-shadow: 0 24px 48px rgba(30,26,22,0.18); animation: floatCard2 7s ease-in-out infinite;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 48px;">
+          <span style="font-family: 'Young Serif', serif; font-size: 18px;">sprig</span>
+          <span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7;">Course gift</span>
+        </div>
+        <div style="font-family: 'Young Serif', serif; font-size: 26px; margin-bottom: 8px;">Prompt Engineering 101</div>
+        <div style="font-size: 14px; opacity: 0.75;">For Dev — "Go build something."</div>
+      </div>
+      <div style="position: absolute; top: 130px; left: 0; width: 360px; background: #1E1A16; color: #FAF6EF; border-radius: 20px; padding: 28px; box-sizing: border-box; box-shadow: 0 32px 64px rgba(30,26,22,0.3); animation: floatCard 6s ease-in-out infinite;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 56px;">
+          <span style="font-family: 'Young Serif', serif; font-size: 20px;">sprig <span style="color: {{ accent }};">●</span></span>
+          <span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6;">AI credits</span>
+        </div>
+        <div style="font-family: 'Young Serif', serif; font-size: 40px; margin-bottom: 10px;">$50<span style="font-size: 18px; opacity: 0.6;"> in tokens</span></div>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-size: 14px; opacity: 0.7;">For Priya — happy graduation 🎓</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Logos / trust strip -->
+  <div style="border-top: 1px solid #EAE2D2; border-bottom: 1px solid #EAE2D2; background: #F4EEE1;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 18px 48px; display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: #8A7D68; letter-spacing: 0.02em;">
+      <span>Works with 40+ AI platforms</span><span>·</span><span>ChatGPT</span><span>Claude</span><span>Midjourney</span><span>Perplexity</span><span>Cursor</span><span>Coursera AI</span>
+    </div>
+  </div>
+
+  <!-- What you can gift -->
+  <section id="catalog" style="max-width: 1280px; margin: 0 auto; padding: 96px 48px 48px; box-sizing: border-box;">
+    <div style="max-width: 560px; margin-bottom: 48px;">
+      <p style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: {{ accent }}; margin: 0 0 12px;">The catalog</p>
+      <h2 style="font-family: 'Young Serif', serif; font-size: 42px; line-height: 1.1; margin: 0; letter-spacing: -1px;">Four ways to give a head start</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+      <sc-for list="{{ catalog }}" as="c" hint-placeholder-count="4">
+        <div style="background: {{ c.bg }}; color: {{ c.fg }}; border-radius: 20px; padding: 28px; min-height: 260px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; transition: transform 0.25s ease;" style-hover="transform: translateY(-6px);">
+          <div style="font-family: 'Young Serif', serif; font-size: 30px; line-height: 1;">{{ c.glyph }}</div>
+          <div>
+            <h3 style="font-family: 'Young Serif', serif; font-size: 22px; margin: 0 0 8px;">{{ c.title }}</h3>
+            <p style="font-size: 14.5px; line-height: 1.55; margin: 0; opacity: 0.82;">{{ c.desc }}</p>
+            <p style="font-size: 13px; font-weight: 600; margin: 14px 0 0; opacity: 0.65;">{{ c.range }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" style="max-width: 1280px; margin: 0 auto; padding: 64px 48px 96px; box-sizing: border-box;">
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 48px; align-items: start;">
+      <div>
+        <p style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: {{ accent }}; margin: 0 0 12px;">How it works</p>
+        <h2 style="font-family: 'Young Serif', serif; font-size: 42px; line-height: 1.1; margin: 0 0 16px; letter-spacing: -1px;">As simple as a gift card</h2>
+        <p style="font-size: 16px; line-height: 1.6; color: #4C4336; margin: 0;">Under two minutes from "I should get them something" to sent.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+        <sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
+          <div style="border: 1.5px solid #E4DCCC; border-radius: 20px; padding: 26px; background: #FFFDF8; box-sizing: border-box;">
+            <div style="font-family: 'Young Serif', serif; font-size: 15px; color: #FFFFFF; background: #1E1A16; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">{{ s.n }}</div>
+            <h3 style="font-family: 'Young Serif', serif; font-size: 20px; margin: 0 0 8px;">{{ s.title }}</h3>
+            <p style="font-size: 14.5px; line-height: 1.55; color: #5C5243; margin: 0;">{{ s.desc }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- For organizations -->
+  <section id="teams" style="background: #1E1A16; color: #FAF6EF;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 48px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;">
+      <div>
+        <p style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: {{ accent }}; margin: 0 0 12px;">Sprig for organizations</p>
+        <h2 style="font-family: 'Young Serif', serif; font-size: 42px; line-height: 1.12; margin: 0 0 20px; letter-spacing: -1px;">Give a hundred people a head start at once</h2>
+        <p style="font-size: 17px; line-height: 1.65; opacity: 0.75; margin: 0 0 32px; text-wrap: pretty;">Colleges, employers, bootcamps, hackathons, community events. Buy in bulk, distribute by CSV or link, and see exactly what got redeemed.</p>
+        <div style="display: flex; gap: 14px;">
+          <a href="#teams" style="background: #FAF6EF; color: #1E1A16; padding: 15px 28px; border-radius: 999px; font-size: 16px; font-weight: 600;" style-hover="background: {{ accent }}; color: #FFFFFF;">Talk to sales</a>
+          <a href="#teams" style="padding: 15px 26px; border-radius: 999px; font-size: 16px; font-weight: 600; border: 1.5px solid rgba(250,246,239,0.3); color: #FAF6EF;" style-hover="border-color: #FAF6EF;">See bulk pricing</a>
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+        <sc-for list="{{ orgPerks }}" as="p" hint-placeholder-count="4">
+          <div style="border: 1px solid rgba(250,246,239,0.16); border-radius: 18px; padding: 24px; box-sizing: border-box;">
+            <div style="font-family: 'Young Serif', serif; font-size: 24px; color: {{ accent }}; margin-bottom: 12px;">{{ p.stat }}</div>
+            <div style="font-size: 14.5px; line-height: 1.5; opacity: 0.75;">{{ p.text }}</div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- Occasions -->
+  <section style="max-width: 1280px; margin: 0 auto; padding: 96px 48px; box-sizing: border-box; text-align: center;">
+    <h2 style="font-family: 'Young Serif', serif; font-size: 38px; margin: 0 0 14px; letter-spacing: -1px;">Right for every "go get 'em" moment</h2>
+    <p style="font-size: 16px; color: #4C4336; margin: 0 0 40px;">Graduations. New jobs. Course completions. Or no reason at all.</p>
+    <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+      <sc-for list="{{ occasions }}" as="o" hint-placeholder-count="6">
+        <span style="border: 1.5px solid #D9CFBC; border-radius: 999px; padding: 12px 24px; font-size: 15px; font-weight: 600; background: #FFFDF8; cursor: pointer; transition: all 0.2s ease;" style-hover="background: #1E1A16; color: #FAF6EF; border-color: #1E1A16;">{{ o }}</span>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- Redeem strip -->
+  <section id="redeem" style="max-width: 1280px; margin: 0 auto 96px; padding: 0 48px; box-sizing: border-box;">
+    <div style="background: #3F6B4F; color: #F4EFE3; border-radius: 28px; padding: 56px 64px; display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap;">
+      <div>
+        <h2 style="font-family: 'Young Serif', serif; font-size: 34px; margin: 0 0 10px; letter-spacing: -0.5px;">Got a sprig?</h2>
+        <p style="font-size: 16px; opacity: 0.8; margin: 0;">Redeem your gift in seconds — no account required.</p>
+      </div>
+      <div style="display: flex; gap: 12px; align-items: center;">
+        <span style="background: rgba(244,239,227,0.12); border: 1px solid rgba(244,239,227,0.25); border-radius: 999px; padding: 15px 24px; font-size: 15px; letter-spacing: 0.15em; font-weight: 600; opacity: 0.85;">GIFT-CODE-HERE</span>
+        <a href="#redeem" style="background: #F4EFE3; color: #2E4F3A; padding: 15px 28px; border-radius: 999px; font-size: 16px; font-weight: 700;" style-hover="background: #1E1A16; color: #FAF6EF;">Redeem →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="border-top: 1px solid #EAE2D2;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; box-sizing: border-box;">
+      <div style="display: flex; align-items: baseline; gap: 6px;">
+        <span style="font-family: 'Young Serif', serif; font-size: 22px;">sprig</span>
+        <span style="width: 7px; height: 7px; border-radius: 50%; background: {{ accent }}; display: inline-block;"></span>
+        <span style="font-size: 14px; color: #8A7D68; margin-left: 12px;">Gift growth.</span>
+      </div>
+      <div style="display: flex; gap: 28px; font-size: 14px; font-weight: 500; color: #5C5243;">
+        <a href="#catalog">Catalog</a>
+        <a href="#teams">Organizations</a>
+        <a href="#redeem">Redeem</a>
+        <a href="#">Support</a>
+      </div>
+      <span style="font-size: 13px; color: #A79A83;">© 2026 Sprig</span>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#E8542F&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#E8542F&quot;, &quot;#3F6B4F&quot;, &quot;#C4922A&quot;, &quot;#5B4FB5&quot;], &quot;section&quot;: &quot;Brand&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accent ?? "#E8542F";
+    return {
+      accent,
+      catalog: [
+        { glyph: "◍", title: "AI credits", desc: "API tokens and platform credits they can spend on any model.", range: "$10 – $500", bg: "#1E1A16", fg: "#FAF6EF" },
+        { glyph: "✳", title: "Subscriptions", desc: "Months of ChatGPT, Claude, Midjourney, and 40+ other tools.", bg: "#E8542F", fg: "#FFF6F2", range: "1 – 12 months" },
+        { glyph: "❋", title: "Courses", desc: "Hands-on AI courses, from first prompt to shipping products.", bg: "#3F6B4F", fg: "#F4EFE3", range: "$20 – $300" },
+        { glyph: "◆", title: "Tools & licenses", desc: "One-time licenses for AI-powered apps they'll actually use.", bg: "#F4EEE1", fg: "#1E1A16", range: "$15 – $250" }
+      ],
+      steps: [
+        { n: "1", title: "Pick a gift", desc: "Choose credits, a subscription, a course, or a tool — or let them decide with flexible credit." },
+        { n: "2", title: "Add a note", desc: "A name, a message, a send date. That's the whole form." },
+        { n: "3", title: "They redeem", desc: "Delivered by email or shareable link. Redeemed in seconds, no account needed." }
+      ],
+      orgPerks: [
+        { stat: "CSV", text: "Upload a list, everyone gets their gift at once." },
+        { stat: "1 invoice", text: "One purchase order, however many recipients." },
+        { stat: "Live", text: "Redemption dashboard — see what landed." },
+        { stat: "Co-brand", text: "Your logo and message on every gift card." }
+      ],
+      occasions: ["🎓 Graduation", "💼 New job", "🎂 Birthday", "🏆 Hackathon prize", "📚 Course completion", "✨ Just because"]
+    };
+  }
+}
+</script>
+</body>
+</html>
